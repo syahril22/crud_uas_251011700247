@@ -1,0 +1,224 @@
+@font-face {
+    font-family: "Plus Jakarta Sans";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../vendor/fonts/plus-jakarta-sans-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Plus Jakarta Sans";
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url("../vendor/fonts/plus-jakarta-sans-latin-500-normal.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Plus Jakarta Sans";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("../vendor/fonts/plus-jakarta-sans-latin-600-normal.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Plus Jakarta Sans";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("../vendor/fonts/plus-jakarta-sans-latin-700-normal.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Plus Jakarta Sans";
+    font-style: normal;
+    font-weight: 800;
+    font-display: swap;
+    src: url("../vendor/fonts/plus-jakarta-sans-latin-800-normal.woff2") format("woff2");
+}
+
+:root {
+    --rl-primary: #e8590c;
+    --rl-primary-dark: #c2410c;
+    --rl-primary-soft: #fff1e6;
+    --rl-accent: #f59f00;
+    --rl-ink: #1f1a17;
+    --rl-ink-soft: #57534e;
+    --rl-muted: #8a817a;
+    --rl-cream: #fffaf5;
+    --rl-line: #efe6dd;
+    --rl-success: #2f9e44;
+    --rl-danger: #e03131;
+    --rl-radius: 18px;
+    --rl-shadow: 0 18px 40px -22px rgba(76, 38, 10, .35);
+    --bs-font-sans-serif: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    --bs-body-color: var(--rl-ink);
+    --bs-primary: #e8590c;
+    --bs-primary-rgb: 232, 89, 12;
+    --bs-link-color: #e8590c;
+    --bs-link-hover-color: #c2410c;
+    --bs-link-color-rgb: 232, 89, 12;
+    --bs-link-hover-color-rgb: 194, 65, 12;
+}
+
+body {
+    font-family: var(--bs-font-sans-serif);
+    color: var(--rl-ink);
+    -webkit-font-smoothing: antialiased;
+}
+
+.btn {
+    --bs-btn-font-weight: 600;
+    border-radius: 12px;
+    padding: .6rem 1.15rem;
+}
+
+.btn-sm {
+    border-radius: 10px;
+    padding: .4rem .75rem;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--rl-primary);
+    --bs-btn-border-color: var(--rl-primary);
+    --bs-btn-hover-bg: var(--rl-primary-dark);
+    --bs-btn-hover-border-color: var(--rl-primary-dark);
+    --bs-btn-active-bg: var(--rl-primary-dark);
+    --bs-btn-active-border-color: var(--rl-primary-dark);
+    --bs-btn-disabled-bg: var(--rl-primary);
+    --bs-btn-disabled-border-color: var(--rl-primary);
+    box-shadow: 0 10px 22px -12px rgba(232, 89, 12, .8);
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--rl-primary);
+    --bs-btn-border-color: var(--rl-primary);
+    --bs-btn-hover-bg: var(--rl-primary);
+    --bs-btn-hover-border-color: var(--rl-primary);
+    --bs-btn-active-bg: var(--rl-primary-dark);
+    --bs-btn-active-border-color: var(--rl-primary-dark);
+}
+
+.btn-soft {
+    background: var(--rl-primary-soft);
+    color: var(--rl-primary-dark);
+    border: 1px solid transparent;
+}
+
+.btn-soft:hover {
+    background: #ffe3cc;
+    color: var(--rl-primary-dark);
+}
+
+.text-primary {
+    color: var(--rl-primary) !important;
+}
+
+.bg-primary {
+    background-color: var(--rl-primary) !important;
+}
+
+.form-control,
+.form-select {
+    border-radius: 12px;
+    border-color: #e7ddd3;
+    padding: .65rem .9rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #f3a571;
+    box-shadow: 0 0 0 .25rem rgba(232, 89, 12, .15);
+}
+
+.form-check-input:checked {
+    background-color: var(--rl-primary);
+    border-color: var(--rl-primary);
+}
+
+.brand-mark {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    display: inline-grid;
+    place-items: center;
+    color: #fff;
+    font-size: 1.15rem;
+    background: linear-gradient(135deg, #f76707 0%, #e8590c 45%, #c2410c 100%);
+    box-shadow: 0 10px 20px -10px rgba(232, 89, 12, .9);
+    flex-shrink: 0;
+}
+
+.brand-name {
+    font-weight: 800;
+    letter-spacing: -.02em;
+    font-size: 1.3rem;
+    line-height: 1;
+}
+
+.brand-name span {
+    color: var(--rl-primary);
+}
+
+.brand-tagline {
+    font-size: .7rem;
+    color: var(--rl-muted);
+    font-weight: 500;
+    letter-spacing: .04em;
+}
+
+.badge-jenis {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    background: var(--rl-primary-soft);
+    color: var(--rl-primary-dark);
+    border-radius: 999px;
+    padding: .35rem .7rem;
+    font-size: .75rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    border-radius: 999px;
+    padding: .3rem .65rem;
+    font-size: .72rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.status-pill::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.status-pill.buka {
+    background: #ebfbee;
+    color: var(--rl-success);
+}
+
+.status-pill.tutup {
+    background: #fff5f5;
+    color: var(--rl-danger);
+}
+
+.swal2-popup {
+    border-radius: 20px !important;
+    font-family: var(--bs-font-sans-serif) !important;
+}
+
+.swal2-styled.swal2-confirm {
+    border-radius: 12px !important;
+}
+
+.swal2-styled.swal2-cancel {
+    border-radius: 12px !important;
+}
